@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>SCUBE HRMS Updates</title>
+    <link>https://kawsar07.github.io/scubehrms_update/appcast.xml</link>
+    <description>SCUBE HRMS app update feed</description>
+    <language>en</language>
+
+    <!-- ANDROID -->
+    <item>
+      <title>Version 1.0.0</title>
+      <description>- Bug fixes and performance improvements
+- UI improvements
+- Security updates</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0600</pubDate>
+      <enclosure url="https://play.google.com/store/apps/details?id=com.scube.scube_peoplehub"
+                 sparkle:version="1.0.0"
+                 sparkle:os="android"
+                 type="application/octet-stream" length="0"/>
+    </item>
+
+    <!-- iOS -->
+    <item>
+      <title>Version 1.0.0</title>
+      <description>- Bug fixes and performance improvements
+- UI improvements
+- Security updates</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0600</pubDate>
+      <enclosure url="https://apps.apple.com/app/id6844988316"
+                 sparkle:version="1.0.0"
+                 sparkle:os="ios"
+                 type="application/octet-stream" length="0"/>
+    </item>
+  </channel>
+</rss>
